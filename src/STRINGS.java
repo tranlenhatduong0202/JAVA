@@ -1,0 +1,10 @@
+import java.util.Scanner;
+
+public class STRINGS {
+    public static void main(String[] args) {
+        Scanner scan = new Scanner(System.in);
+        System.out.println("Enter a text: ");
+        String text = scan.next();
+        System.out.println("lenghth: " +text.length());
+    }
+}
